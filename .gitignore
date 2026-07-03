@@ -1,0 +1,24 @@
+# Ollama model files (~18GB)
+models/
+
+# SQLite runtime data (regenerated per environment)
+index.db
+*.db-journal
+*.db-wal
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test artifacts
+test_*.json
+debug_*.py
+seed_test_data.py
